@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OAuth tokens & credentials
+tokens.json
+credentials.json
+client_secret*.json
+*.pem
+*.key
+
+# Database (contains personal activity data)
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+summary-cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Google Cloud credentials
+.config/gcloud/
+application_default_credentials.json

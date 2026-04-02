@@ -1,0 +1,43 @@
+{
+  "name": "Example Core Values",
+  "description": "A generic set of professional core values for any team. Customize or create your own preset.",
+  "language": "en",
+  "values": [
+    {
+      "key": "ownership",
+      "name": "Ownership",
+      "description": "Take full responsibility for outcomes, not just tasks",
+      "keywords": ["led", "owned", "drove", "initiated", "resolved", "delivered"]
+    },
+    {
+      "key": "collaboration",
+      "name": "Collaboration",
+      "description": "Work effectively with others to achieve shared goals",
+      "keywords": ["paired", "reviewed", "discussed", "aligned", "synced", "helped"]
+    },
+    {
+      "key": "impact",
+      "name": "Impact Over Effort",
+      "description": "Focus on measurable results rather than hours worked",
+      "keywords": ["shipped", "launched", "improved", "reduced", "increased", "automated"]
+    },
+    {
+      "key": "learning",
+      "name": "Continuous Learning",
+      "description": "Actively seek knowledge and share it with others",
+      "keywords": ["learned", "studied", "researched", "shared", "documented", "taught"]
+    },
+    {
+      "key": "quality",
+      "name": "Quality Excellence",
+      "description": "Maintain high standards in every deliverable",
+      "keywords": ["tested", "refactored", "optimized", "reviewed", "validated", "polished"]
+    },
+    {
+      "key": "communication",
+      "name": "Clear Communication",
+      "description": "Share context, decisions, and progress transparently",
+      "keywords": ["updated", "presented", "wrote", "documented", "reported", "announced"]
+    }
+  ]
+}
